@@ -41,6 +41,11 @@
             <version>6.0.3</version>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>com.password4j</groupId>
+            <artifactId>password4j</artifactId>
+            <version>1.7.2</version>
+        </dependency>
     </dependencies>
 
     <build>
